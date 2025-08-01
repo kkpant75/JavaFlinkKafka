@@ -1,0 +1,61 @@
+# -----------------------
+# Java and Build Outputs
+# -----------------------
+*.class
+*.jar
+*.war
+*.ear
+
+# -----------------------
+# Log Files
+# -----------------------
+*.log
+
+# -----------------------
+# Maven
+# -----------------------
+target/
+!.mvn/wrapper/maven-wrapper.jar
+
+# -----------------------
+# Gradle
+# -----------------------
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+
+# -----------------------
+# Eclipse
+# -----------------------
+.project
+.classpath
+.cproject
+.settings/
+bin/
+
+# -----------------------
+# IntelliJ IDEA
+# -----------------------
+.idea/
+*.iml
+*.iws
+out/
+
+# -----------------------
+# VS Code
+# -----------------------
+.vscode/
+
+# -----------------------
+# OS Specific
+# -----------------------
+.DS_Store
+Thumbs.db
+
+# -----------------------
+# Testing
+# -----------------------
+test-output/
+surefire-reports/
+
+target/*
